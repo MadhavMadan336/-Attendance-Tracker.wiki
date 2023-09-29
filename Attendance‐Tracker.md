@@ -6,7 +6,9 @@ Objective:
 The goal of this project is to create a simple attendance tracker system using Python. The system should allow users to:
 
 Add new attendees
+
 Mark attendance for a specific date
+
 View attendance records
 
 Features:
