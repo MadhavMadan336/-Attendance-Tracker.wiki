@@ -12,29 +12,39 @@ Mark attendance for a specific date
 View attendance records
 
 Features:
+
 Mark Attendance:
+
 Users should be able to select a date and mark the attendance for each attendee. The attendance data should be stored along with the date.
 
 View Attendance Records:
+
 Allow users to view attendance records for specific dates or date ranges. This could be displayed in a tabular format.
 
 User-Friendly Interface:
+
 Create a simple, user-friendly command-line or GUI interface for interacting with the application.
 
 Optional Features (for more advanced versions):
 
 Export to Excel/CSV:
+
 Add functionality to export attendance data in Excel or CSV format for further analysis.
 
 Email Notifications:
+
 Implement automated email notifications for notifying absentees or sending attendance summaries.
 
 Graphical Reports:
+
 Create visual representations of attendance data using libraries.
 
 Tools and Libraries:
+
 Python (3.x)
+
 GUI Library (if using a graphical interface, e.g., Tkinter)
 
 Conclusion:
+
 The Simple Attendance Tracker project aims to provide a convenient solution for tracking attendance in various settings. It can be extended and customized based on specific requirements and can serve as a foundation for more complex attendance tracking systems.
