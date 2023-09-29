@@ -5,45 +5,45 @@ Project Description:
 Objective:
 The goal of this project is to create a simple attendance tracker system using Python. The system should allow users to:
 
-Add new attendees
+•	Add new attendees
 
-Mark attendance for a specific date
+•	Mark attendance for a specific date
 
-View attendance records
+•	View attendance records
 
 Features:
 
-Mark Attendance:
+1.	Mark Attendance:
 
-Users should be able to select a date and mark the attendance for each attendee. The attendance data should be stored along with the date.
+•	Users should be able to select a date and mark the attendance for each attendee. The attendance data should be stored along with the date.
 
-View Attendance Records:
+2.	View Attendance Records:
 
-Allow users to view attendance records for specific dates or date ranges. This could be displayed in a tabular format.
+•	Allow users to view attendance records for specific dates or date ranges. This could be displayed in a tabular format.
 
-User-Friendly Interface:
+3.	User-Friendly Interface:
 
-Create a simple, user-friendly command-line or GUI interface for interacting with the application.
+•	Create a simple, user-friendly command-line or GUI interface for interacting with the application.
 
 Optional Features (for more advanced versions):
 
-Export to Excel/CSV:
+1.	Export to Excel/CSV:
 
-Add functionality to export attendance data in Excel or CSV format for further analysis.
+•	Add functionality to export attendance data in Excel or CSV format for further analysis.
 
-Email Notifications:
+2.	Email Notifications:
 
-Implement automated email notifications for notifying absentees or sending attendance summaries.
+•	Implement automated email notifications for notifying absentees or sending attendance summaries.
 
-Graphical Reports:
+3.	Graphical Reports:
 
-Create visual representations of attendance data using libraries.
+•	Create visual representations of attendance data using libraries.
 
 Tools and Libraries:
 
-Python (3.x)
+•	Python (3.x)
 
-GUI Library (if using a graphical interface, e.g., Tkinter)
+•	GUI Library (if using a graphical interface, e.g., Tkinter)
 
 Conclusion:
 
